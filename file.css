@@ -1,0 +1,112 @@
+body{
+    background-color: black;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    background: radial-gradient(circle at center, #020024, #000000 70%);
+    justify-content:center;
+    align-items:center;
+    height: 100vh;
+}
+
+.square{
+    position:relative;
+    width: 400px;
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+
+.jarvis-text{
+    margin-top: 40px;
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #8f9bff;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    text-align: center;
+
+    text-shadow:
+        0 0 10px rgba(143,155,255,0.8),
+        0 0 25px rgba(107,114,255,0.6),
+        0 0 45px rgba(107,114,255,0.4);
+
+    animation: glowText 2.5s ease-in-out infinite;
+}
+
+.square span:nth-child(1){
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    box-shadow: 0 0 50px rgb(25,0,255), inset 0 0 50px rgb(25,0,255);
+    background-image: radial-gradient(#6b72ff00 50%, #000dff3b 40%);
+    border-radius: 37%-63%-62%-38%/ 41% 44% 56% 49%;
+    transition:0.5s;
+    animation: animate1 6s linear infinite
+}
+
+.square span:nth-child(2){
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    box-shadow: 0 0 50px rgb(25,0,255), inset 0 0 50px rgb(25,0,255);
+    background-image: radial-gradient(#6b72ff00 50%, #000dff3b 40%);
+    border-radius: 37%-63%-62%-38%/ 41% 44% 56% 49%;
+    transition:0.5s;
+    animation: animate1 4s linear infinite
+}
+
+.square span:nth-child(3){
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    box-shadow: 0 0 50px rgb(25,0,255), inset 0 0 50px rgb(25,0,255);
+    background-image: radial-gradient(#6b72ff00 50%, #000dff3b 40%);
+    border-radius: 37%-63%-62%-38%/ 41% 44% 56% 49%;
+    transition:0.5s;
+    animation: animate1 8s linear infinite
+    
+}
+
+@keyframes animate1 {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes animate2 {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes animate3 {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes glowText {
+    0% { opacity: 0.6; }
+    50% { opacity: 1; }
+    100% { opacity: 0.6; }
+}
